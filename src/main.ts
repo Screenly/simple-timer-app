@@ -7,6 +7,7 @@ import {
   getTimeZone,
   isLightColor,
   setupErrorHandling,
+  setupSentry,
   setupTheme,
   signalReady,
 } from '@screenly/edge-apps'
@@ -21,6 +22,7 @@ const TIMER_UPDATE_INTERVAL_MS = 1000
 const RING_VIEWBOX_SIZE = 400
 
 document.addEventListener('DOMContentLoaded', async () => {
+  setupSentry('simple-timer-app')
   setupErrorHandling()
 
   const { primary } = setupTheme()
